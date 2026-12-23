@@ -132,7 +132,8 @@ function renderDonationDemo(){
 }
 
 function setupDonationBuilder(){
- const panel=$('donationBuilderPanel'),modal=$('donationBuilderModal'),status=$('donationStatus');\n if(currentStaff&&currentStaff.role==='admin')$('openDonationDemo').hidden=false;
+ const panel=$('donationBuilderPanel'),modal=$('donationBuilderModal'),status=$('donationStatus');
+ if(currentStaff&&currentStaff.role==='admin')$('openDonationDemo').hidden=false;
  $('openDonationDemo').addEventListener('click',()=>{$('donationDemoModal').classList.add('open');donationDemoStep=0;renderDonationDemo()});
  $('closeDonationDemo').addEventListener('click',()=>$('donationDemoModal').classList.remove('open'));
  $('demoBack').addEventListener('click',()=>{donationDemoStep=Math.max(0,donationDemoStep-1);renderDonationDemo()});
